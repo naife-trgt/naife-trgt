@@ -76,11 +76,11 @@ A minimalist expense tracking application that allows users to manage personal e
 
 **Technologies:** Flutter · Dart · Firebase Authentication · Cloud Firestore
 
-### 🏥 Hospital Management System
+### 🏥 [Hospital Patient Tracking System](https://github.com/naife-trgt/HASTANE_YONETIM_SISTEMI)
 
-A database-driven hospital management application developed to practice software development and database operations.
+A desktop patient-tracking application with user registration, patient record listing, and patient record management.
 
-**Technologies:** C# · SQL Server
+**Technologies:** C# · Windows Forms · SQL Server
 
 ### 📊 Credit Risk Prediction
 
