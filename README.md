@@ -1,90 +1,104 @@
-# 👋 Hi, I'm Naife Turgut
+# <img src="https://img.shields.io/badge/NAIFE_TURGUT-10152B?style=for-the-badge&logo=github&logoColor=white" />
 
-### Computer Engineering Student | Software Developer | AI & Machine Learning Enthusiast
+### `Computer Engineering Student` · `Software Developer` · `AI Enthusiast`
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+software+that+solves+real+problems;Exploring+Artificial+Intelligence;Developing+with+Flutter+%26+Kotlin;Always+learning%2C+always+building." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8B9CF6&center=true&vCenter=true&width=750&lines=Building+software+that+solves+real+problems;Exploring+Artificial+Intelligence;Developing+mobile+applications;Turning+ideas+into+working+products." alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/naife-trgt">
+    <img src="https://img.shields.io/badge/GitHub-naife--trgt-181717?style=for-the-badge&logo=github" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Software%20%26%20AI-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Always%20Learning-7C3AED?style=for-the-badge" />
 </p>
 
 ---
 
-## 🚀 About Me
+## 🌌 About Me
 
-I'm a **4th-year Computer Engineering student at Kastamonu University**, passionate about software development and artificial intelligence.
+Hello! I'm **Naife Turgut**, a fourth-year Computer Engineering student at **Kastamonu University**.
 
-I enjoy turning ideas into practical applications, exploring intelligent systems, and continuously improving my technical skills through hands-on projects.
+I'm passionate about developing practical software applications and exploring how Artificial Intelligence can solve real-world problems.
 
-- 🎓 Computer Engineering student at Kastamonu University
+I enjoy learning by building projects, experimenting with new technologies, and turning ideas into functional applications.
+
+- 🎓 Computer Engineering Student — Kastamonu University
 - 💻 Interested in software engineering and application development
-- 🧠 Exploring Artificial Intelligence and Machine Learning
-- 📱 Building mobile applications with Flutter and Kotlin
-- 🔍 Interested in solving real-world problems through technology
-- 🌱 Always learning and working on new projects
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 📱 Developing mobile applications with Flutter and Kotlin
+- 🧩 Interested in intelligent systems and data-driven solutions
+- 🌱 Continuously learning and improving through hands-on projects
 
 ---
 
-## 💻 Tech Stack
+## ⚡ Tech Stack
 
-**Programming Languages**
+### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
-**Frameworks & Technologies**
+### Frameworks & Tools
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
-**Areas of Interest**
+### Areas of Interest
 
 `Artificial Intelligence` · `Machine Learning` · `Deep Learning` · `Mobile Development` · `Data Science`
 
 ---
 
-## 🌟 Featured Projects
+## 🚀 Featured Projects
 
 ### 🤖 [AIOrganizer](https://github.com/naife-trgt/AIOrganizer)
 
 An AI-powered Android application designed to intelligently classify and organize files.
 
-**Tech:** Kotlin · Jetpack Compose · OpenAI API · Google ML Kit · Room
+**Technologies:** Kotlin · Jetpack Compose · OpenAI API · Google ML Kit · Room Database
 
 ### 💰 [HarcamaTakip](https://github.com/naife-trgt/HarcamaTakip)
 
-A minimalist expense tracking application that helps users manage personal spending, organize expenses by category, and monitor monthly totals.
+A minimalist expense tracking application that allows users to manage personal expenses, organize spending by category, and monitor monthly totals.
 
-**Tech:** Flutter · Dart · Firebase Authentication · Cloud Firestore
+**Technologies:** Flutter · Dart · Firebase Authentication · Cloud Firestore
 
 ### 🏥 Hospital Management System
 
-A database-driven hospital management project developed to practice software development and database operations.
+A database-driven hospital management application developed to practice software development and database operations.
 
-**Tech:** C# · SQL Server
+**Technologies:** C# · SQL Server
 
 ### 📊 Credit Risk Prediction
 
 A machine learning project focused on credit risk prediction using Python.
 
-**Tech:** Python · Machine Learning
+**Technologies:** Python · Machine Learning
 
 ---
 
-## 📈 GitHub Statistics
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=naife-trgt&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naife-trgt&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=naife-trgt&show_icons=true&theme=tokyonight&hide_border=true&bg_color=10152B&title_color=8B9CF6&icon_color=67E8F9&text_color=D1D5DB" alt="GitHub Statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naife-trgt&layout=compact&theme=tokyonight&hide_border=true&bg_color=10152B&title_color=8B9CF6&text_color=D1D5DB" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=naife-trgt&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=naife-trgt&theme=tokyonight&hide_border=true&background=10152B&ring=8B9CF6&fire=67E8F9&currStreakLabel=8B9CF6" alt="GitHub Contribution Streak" />
 </p>
 
 ---
@@ -93,23 +107,27 @@ A machine learning project focused on credit risk prediction using Python.
 
 - Artificial Intelligence and intelligent agents
 - Machine Learning and Deep Learning
-- AI-powered software applications
+- AI-powered application development
 - Modern mobile application architectures
-- Building practical, user-focused software
+- Building scalable and user-focused software
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm open to connecting with developers, learning from new experiences, and collaborating on meaningful technology projects.
+I'm always open to learning opportunities, meaningful collaborations, and connecting with people who are passionate about technology.
 
 <p align="center">
   <a href="https://github.com/naife-trgt">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:1D4ED8,100:10152B&height=110&section=footer" width="100%" />
+</p>
 
 <p align="center">
   <i>"Great things are built one project at a time."</i>
